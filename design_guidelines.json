@@ -1,0 +1,142 @@
+{
+  "design_system": {
+    "typography": {
+      "font_family": {
+        "heading": "Chivo, sans-serif",
+        "body": "Inter, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl font-black tracking-tight",
+        "h2": "text-3xl font-bold tracking-tight",
+        "h3": "text-2xl font-bold",
+        "body_lg": "text-lg font-medium leading-relaxed",
+        "body": "text-base font-normal leading-relaxed",
+        "caption": "text-sm font-medium text-muted-foreground",
+        "mono_lg": "text-xl font-mono font-bold tracking-wider",
+        "mono_base": "text-base font-mono font-medium"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#2563EB",
+          "foreground": "#FFFFFF",
+          "hover": "#1D4ED8"
+        },
+        "secondary": {
+          "DEFAULT": "#F97316",
+          "foreground": "#FFFFFF",
+          "hover": "#EA580C"
+        },
+        "background": "#F8FAFC",
+        "surface": "#FFFFFF",
+        "text": {
+          "primary": "#0F172A",
+          "secondary": "#64748B",
+          "muted": "#94A3B8"
+        },
+        "border": "#E2E8F0",
+        "success": "#16A34A",
+        "error": "#DC2626"
+      },
+      "usage": {
+        "background": "bg-[#F8FAFC]",
+        "card_bg": "bg-white shadow-sm border border-slate-200",
+        "text_main": "text-slate-900",
+        "text_muted": "text-slate-500",
+        "primary_btn": "bg-blue-600 hover:bg-blue-700 text-white shadow-md active:scale-95 transition-all",
+        "secondary_btn": "bg-white border-2 border-slate-200 hover:border-slate-300 text-slate-700 hover:bg-slate-50"
+      }
+    },
+    "layout": {
+      "container": "max-w-md mx-auto min-h-screen bg-slate-50 shadow-2xl shadow-slate-200/50 overflow-hidden relative",
+      "spacing": {
+        "page_padding": "p-6",
+        "section_gap": "gap-6",
+        "item_gap": "gap-4"
+      },
+      "radius": {
+        "default": "rounded-xl",
+        "button": "rounded-lg",
+        "input": "rounded-md"
+      }
+    },
+    "components": {
+      "buttons": {
+        "base": "h-12 px-6 font-bold tracking-wide flex items-center justify-center gap-2 transition-transform duration-100",
+        "primary": "bg-blue-600 text-white hover:bg-blue-700 shadow-[0_4px_0_0_#1e40af] active:shadow-none active:translate-y-[4px]",
+        "secondary": "bg-white text-slate-700 border-2 border-slate-200 hover:border-slate-300 shadow-[0_4px_0_0_#e2e8f0] active:shadow-none active:translate-y-[4px]",
+        "destructive": "bg-red-50 text-red-600 border-2 border-red-100 hover:bg-red-100"
+      },
+      "inputs": {
+        "base": "h-12 px-4 bg-white border-2 border-slate-200 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10 transition-all outline-none font-medium text-slate-900 placeholder:text-slate-400 rounded-lg w-full"
+      },
+      "cards": {
+        "product": "bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow group relative overflow-hidden",
+        "location_badge": "inline-flex items-center gap-2 px-3 py-1.5 bg-slate-100 text-slate-700 rounded-md font-mono text-sm font-bold border border-slate-200"
+      }
+    },
+    "motion": {
+      "default_transition": "transition-all duration-200 ease-out",
+      "hover_lift": "hover:-translate-y-1",
+      "active_press": "active:scale-95"
+    }
+  },
+  "assets": {
+    "images": {
+      "login_bg": {
+        "url": "https://images.unsplash.com/photo-1761034278174-bf8d69530182?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBicmlnaHQlMjB3YXJlaG91c2UlMjBpbnRlcmlvciUyMG1pbmltYWx8ZW58MHx8fHwxNzcwMDE5MDQ0fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Clean minimal warehouse background",
+        "usage": "Login page background with 90% white overlay"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "mapping": {
+        "search": "Search",
+        "add": "Plus",
+        "edit": "Pencil",
+        "delete": "Trash2",
+        "location": "MapPin",
+        "box": "Package",
+        "menu": "Menu",
+        "close": "X",
+        "check": "Check",
+        "language": "Globe"
+      }
+    }
+  },
+  "pages": {
+    "login": {
+      "structure": "Centered card on blurred warehouse bg",
+      "elements": [
+        "Logo/Title: m-склад (text-4xl font-black text-blue-600)",
+        "Password Input: Large, centered text",
+        "Submit Button: Full width, 'Tactile' style"
+      ]
+    },
+    "home": {
+      "structure": "Header with Lang Switch -> Search Bar -> Results Grid",
+      "search_bar": "Sticky top, large input, clear button",
+      "results": "Grid of Product Cards. Each card shows Code (Mono), Location Badges, Edit/Delete actions"
+    },
+    "add_product": {
+      "structure": "Form with big touch targets",
+      "fields": ["Product Code (Numeric)", "Column (Number)", "Shelf (Number)", "Side (Left/Right Segmented Control)"]
+    },
+    "edit_product": {
+      "structure": "Similar to Add, but pre-filled. Highlight 'Current Location' vs 'New Location'"
+    }
+  },
+  "universal_guidelines": [
+    "Use 'Tactile' buttons (shadow-bottom) to give a physical feel for warehouse workers wearing gloves.",
+    "Typography for numbers (codes, shelves) MUST be Monospace (JetBrains Mono) for readability.",
+    "High contrast is non-negotiable. No subtle greys for essential text.",
+    "Touch targets must be at least 48px height.",
+    "Use 'Sonner' for success/error toasts (e.g., 'Product Added', 'Wrong Password').",
+    "Language toggle should be prominent in the header.",
+    "All interactive elements must have data-testid attributes."
+  ],
+  "instructions_to_main_agent": "Implement the app using React + Tailwind + Shadcn. Use the provided color palette and typography. Ensure the layout is mobile-responsive (max-w-md mx-auto style for desktop to simulate mobile app). Use the 'Tactile' button style defined in components.buttons.primary. Mock the backend calls if necessary but ensure the flow works."
+}
